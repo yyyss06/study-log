@@ -1,5 +1,5 @@
 
-scores = [88, 92, 57, 75, 66]
+scores = [88, 92, 57, 75, 66, 77, 88]
 def grade(score):
     if score >= 90:
         return "优秀"
